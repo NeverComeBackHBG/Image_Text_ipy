@@ -1,0 +1,18 @@
+# AutoDL 图文相似度分析配置
+
+# 模型配置
+models:
+  # BGE-M3 向量化模型
+  bge_model: "BAAI/bge-m3"
+  
+  # Qwen2.5-VL 本地模型路径 (AutoDL 镜像预装)
+  vision_model: "/root/models/Qwen2.5-VL-7B-Instruct"
+
+# 处理配置
+processing:
+  batch_size: 1
+  timeout: 120
+
+# 输出配置
+output:
+  include_details: true

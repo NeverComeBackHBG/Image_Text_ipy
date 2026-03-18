@@ -1,0 +1,17 @@
+[
+  {
+    "id": "001",
+    "text": "这家酒店位于繁华的市中心，装修豪华，服务周到，房间干净整洁",
+    "image_path": "https://example.com/hotel.jpg"
+  },
+  {
+    "id": "002",
+    "text": "风景优美的古镇，蓝天白云，古色古香的建筑，小桥流水",
+    "image_path": "https://example.com/ancient_town.jpg"
+  },
+  {
+    "id": "003",
+    "text": "海鲜新鲜美味，价格实惠，环境优雅，服务热情",
+    "image_path": "https://example.com/seafood.jpg"
+  }
+]

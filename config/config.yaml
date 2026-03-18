@@ -1,0 +1,35 @@
+# 图文相似度分析配置
+
+# 模型配置
+models:
+  # 文本向量化模型
+  bge_model: "BAAI/bge-m3"
+
+  # 视觉模型配置（本地Ollama或API）
+  vision:
+    provider: "ollama"  # 可选: "ollama", "openrouter", "api"
+    model: "qwen2.5-vl:7b-instruct"
+    base_url: "http://localhost:11434"  # Ollama本地地址
+    # provider: "openrouter"  # 切换到云端API
+    # model: "qwen/qwen2.5-vl-7b-instruct"
+    # api_key: "${OPENROUTER_API_KEY}"
+
+# HanLP配置
+hanlp:
+  pretrained: "standard"  # 标准模型
+
+# 处理配置
+processing:
+  batch_size: 1
+  max_workers: 4
+  timeout: 120  # 单条处理超时时间（秒）
+
+# 图像处理配置
+image:
+  max_size: 1024  # 图像最大边长
+  cache_dir: "./models"
+
+# 输出配置
+output:
+  format: "json"  # json, csv
+  include_details: true  # 是否包含详细信息
